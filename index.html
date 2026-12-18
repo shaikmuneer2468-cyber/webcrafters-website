@@ -123,15 +123,15 @@
     <section class="contact-section section" id="contact">
       <div class="container contact-grid">
         <div class="contact-copy"><div class="eyebrow">LET'S MAKE IT HAPPEN</div><h2>Have a project<br>in mind? <span>Let's talk.</span></h2><p>Tell us a little about your business and what you need. We'll get back to you to discuss the next steps.</p><div class="contact-details"><a href="mailto:shaikmuneer4444@gmail.com"><span class="detail-icon">✉</span><span><small>EMAIL</small><b>shaikmuneer4444@gmail.com</b></span></a><a href="tel:+919542441357"><span class="detail-icon">↗</span><span><small>PHONE</small><b>+91 95424 41357</b></span></a></div></div>
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
           <div class="form-heading"><span>START A CONVERSATION</span><b>Tell us about your project.</b></div>
+          <input type="hidden" name="_subject" value="New WebCrafters website enquiry">
           <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
           <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
           <label for="service">What do you need?</label><select id="service" name="service" required><option value="">Select a service</option><option>New website design & development</option><option>Domain & hosting setup</option><option>Website maintenance</option><option>Website redesign</option><option>Other / Not sure yet</option></select>
           <label for="message">Project details</label><textarea id="message" name="message" rows="4" placeholder="A few details about your website..." required></textarea>
           <button class="button button-primary form-submit" type="submit">Send enquiry <span>↗</span></button>
-          <p class="form-note">This opens your email app with your enquiry ready to send.</p>
-          <p class="form-status" id="formStatus" role="status"></p>
+          <p class="form-note">Your enquiry will be sent to WebCrafters through our secure form service.</p>
         </form>
       </div>
     </section>
