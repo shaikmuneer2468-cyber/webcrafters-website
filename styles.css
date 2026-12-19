@@ -54,3 +54,10 @@
 .about-brand-visual{background:#071b35;padding:16px;}
 .founder-brand-image{width:100%;height:100%;object-fit:contain;display:block;border-radius:10px;position:relative;z-index:2;}
 .about-brand-visual .about-stamp,.about-brand-visual .about-panel{display:none;}
+
+/* Restore the clean sans-serif service-card typography shown in the earlier design */
+.service-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+.service-card h3{font-family:"DM Sans",Arial,sans-serif;font-size:20px;font-weight:700;line-height:1.3;letter-spacing:-.35px;}
+.service-card p,.card-number,.card-link{font-family:"DM Sans",Arial,sans-serif;}
+@media(max-width:900px){.service-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:700px){.service-grid{grid-template-columns:1fr;}}
