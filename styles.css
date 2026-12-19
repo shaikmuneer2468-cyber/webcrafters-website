@@ -10,3 +10,40 @@
 @media(max-width:900px){.main-nav{gap:19px}.hero-grid{gap:15px}.hero-visual{transform:scale(.9)}.about-grid{gap:45px}.contact-grid{gap:45px}}
 @media(max-width:700px){.container{width:min(100% - 36px,540px)}.site-header{height:70px}.menu-toggle{display:block}.main-nav{display:none;position:absolute;top:70px;left:0;right:0;background:#101c3a;padding:20px 24px 25px;flex-direction:column;align-items:stretch;gap:19px;border-top:1px solid rgba(255,255,255,.1)}.main-nav.open{display:flex}.nav-cta{text-align:center}.hero{padding:65px 0 22px}.hero-grid{grid-template-columns:1fr;gap:8px}.hero h1{font-size:clamp(45px,12vw,61px);letter-spacing:-2.7px}.hero-text{font-size:13px}.hero-proof{margin-top:30px}.hero-visual{height:340px;transform:none;margin:5px -8px 0}.browser-card{width:88%;}.mock-site{height:255px}.mock-side{right:10px;width:115px;height:155px}.mock-heading{font-size:30px}.float-top{right:-2px;top:35px}.float-bottom{left:0;bottom:28px}.hero-bottom{margin-top:25px;font-size:7px;letter-spacing:1px}.section{padding:72px 0}.section-heading{display:block;margin-bottom:32px}.section-heading>p{margin-top:18px}.section-heading h2,.about-copy h2{font-size:37px}.service-grid,.project-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.service-grid{gap:13px}.service-card{min-height:0;padding:25px}.service-card p{min-height:0}.project-preview{height:245px}.about-grid{gap:35px}.about-visual{height:330px}.about-copy h2{margin-bottom:18px}.process-grid{grid-template-columns:1fr 1fr;gap:28px 18px}.step-line{margin:12px 0 17px}.contact-grid{gap:38px}.contact-copy h2{font-size:42px}.contact-form{padding:23px}.footer-main{align-items:flex-start;gap:18px;flex-wrap:wrap}.footer-main p{order:3;width:100%}.footer-bottom{gap:12px;flex-direction:column}.project-info h3{font-size:15px}}
 @media(max-width:390px){.hero h1{font-size:43px}.hero-actions{gap:17px;flex-wrap:wrap}.browser-address{padding:5px 18px}.mock-nav span{font-size:6px}.float-card{padding:9px 10px}.float-card b{font-size:9px}.float-card small{font-size:7px}.process-grid{grid-template-columns:1fr}.welding-art strong{font-size:45px}.dental-copy strong{font-size:27px}}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25D366;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  z-index: 9999;
+  transition: transform 0.2s ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-3px);
+  background: #1ebe5d;
+}
+
+.whatsapp-icon {
+  font-size: 22px;
+}
+
+@media (max-width: 600px) {
+  .whatsapp-float {
+    bottom: 18px;
+    right: 15px;
+    padding: 13px 17px;
+  }
+}
